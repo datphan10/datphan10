@@ -1,34 +1,44 @@
 # Hi, I'm Phan Việt Thành Đạt 👋
 
-I'm a Computer Engineering student interested in AI, Computer Vision, Robotics, and Embedded Systems.
+I'm an Electronics and Telecommunications Engineering student with interests in **Embedded Systems, Edge AI, Computer Vision, and Robotics**.
+
+I enjoy building practical systems that combine embedded hardware, computer vision, real-time processing, and IoT connectivity.
 
 ## 🔧 Technical Skills
 
-- Programming: Python, C/C++
-- AI / Computer Vision: OpenCV, PyTorch, YOLO, MediaPipe
-- Robotics: ROS2, Raspberry Pi, Orbbec Astra Mini S
-- Embedded / IoT: ESP32, Arduino, MQTT
-- Tools: Git, Linux, Docker, VS Code
+- **Programming:** C, C++, Python
+- **Embedded Systems:** ESP32, STM32, Raspberry Pi
+- **AI / Computer Vision:** PyTorch, OpenCV, MediaPipe
+- **Communication / IoT:** UART, I2C, SPI, MQTT
+- **Development Tools:** Git, Linux, VS Code, Proteus
 
 ## 🚀 Featured Projects
 
-### Driver Monitoring System
-A real-time driver monitoring system using facial landmarks to detect drowsiness, yawning, and head pose.
+### 🚗 AI Driver Monitoring System
 
-**Tech stack:** Python, PyTorch, OpenCV, MediaPipe
+A real-time driver monitoring system based on **98-point facial landmark detection**, Eye Aspect Ratio (EAR), Mouth Aspect Ratio (MAR), and head pose estimation.
 
-### Object Following Robot
-A ROS2-based object tracking system using YOLO and depth camera for an autonomous object-following robot.
+The system processes facial information in real time and provides visual and audio warnings for driver-state monitoring.
 
-**Tech stack:** ROS2, YOLOv8, OpenCV, Raspberry Pi 5, Orbbec Astra Mini S
+**Tech Stack:** Python, PyTorch, OpenCV, MediaPipe
 
-### SCADA IoT Dashboard
-A mini SCADA/IoT monitoring system using MQTT, Node-RED, Ignition, and PostgreSQL.
+**Repository:**  
+[AI-Driver-Monitoring-System](https://github.com/datphan10/AI-Driver-Monitoring-System)
 
-**Tech stack:** Docker, MQTT, Node-RED, Ignition, PostgreSQL
+---
+
+### 🌐 ESP32 Industrial Environment Monitoring System
+
+An IoT-based environmental monitoring system designed to monitor **temperature, humidity, light intensity, sound level, and gas/air-quality values**.
+
+The ESP32 collects sensor data, controls local warning devices, and synchronizes measurements with Firebase for real-time monitoring through a web dashboard.
+
+**Tech Stack:** ESP32, C/C++, Firebase, IoT, HTML, JavaScript, Chart.js
+
+**Repository:**  
+[ESP32-Industrial-Environment-Monitoring](https://github.com/datphan10/ESP32_Industrial_Environment_Monitoring)
 
 ## 📫 Contact
 
-- Email: datpvt10@gmail.com
-- GitHub: https://github.com/datphan10
-
+- **Email:** [datpvt10@gmail.com](mailto:datpvt10@gmail.com)
+- **GitHub:** [github.com/datphan10](https://github.com/datphan10)
