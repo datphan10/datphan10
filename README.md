@@ -25,7 +25,9 @@ Currently, I am continuously honing my skills in **C/C++, microcontrollers, embe
 
 ### AI-based Driver Monitoring System
 
-A real-time driver monitoring system that utilizes **98 facial landmarks** to analyze eye closure, yawning, and head posture, while issuing visual and audible alerts upon detecting abnormal behavior. **Technologies:** Python • PyTorch • OpenCV • MediaPipe • MobileNetV2
+A real-time driver monitoring system that utilizes **98 facial landmarks** to analyze eye closure, yawning, and head posture, while issuing visual and audible alerts upon detecting abnormal behavior.
+
+**Technologies:** Python • PyTorch • OpenCV • MediaPipe • MobileNetV2
 
 🔗 [View source code](https://github.com/datphan10/AI-Driver-Monitoring-System)
 
@@ -33,7 +35,9 @@ A real-time driver monitoring system that utilizes **98 facial landmarks** to an
 
 ### ESP32 Industrial Environment Monitoring System
 
-An IoT system utilizing the ESP32 to monitor parameters such as **temperature, humidity, light, sound, and air/gas quality**, featuring automated device control and real-time data display via Firebase. **Technologies:** ESP32 • C/C++ • I2C • ADC • Firebase • JavaScript
+An IoT system utilizing the ESP32 to monitor parameters such as **temperature, humidity, light, sound, and air/gas quality**, featuring automated device control and real-time data display via Firebase.
+
+**Technologies:** ESP32 • C/C++ • I2C • ADC • Firebase • JavaScript
 
 🔗 [View source code repository](https://github.com/datphan10/ESP32_Industrial_Environment_Monitoring)
 
@@ -41,7 +45,9 @@ An IoT system utilizing the ESP32 to monitor parameters such as **temperature, h
 
 ### ESP32 Smart Door Lock with Blynk Integration
 
-An IoT smart door lock featuring **keypad authentication, password storage in EEPROM, LCD feedback, servo control, a security lock mode, and remote control via Blynk**. **Technologies:** ESP32 • C++ • PlatformIO • Blynk IoT • EEPROM • I2C
+An IoT smart door lock featuring **keypad authentication, password storage in EEPROM, LCD feedback, servo control, a security lock mode, and remote control via Blynk**.
+
+**Technologies:** ESP32 • C++ • PlatformIO • Blynk IoT • EEPROM • I2C
 
 🔗 [View source code repository](https://github.com/datphan10/ESP32-Smart-Door-Lock-Blynk)
 
